@@ -1,0 +1,158 @@
+[
+ {
+  "key": "P1",
+  "time": "2026-12-25T10:00",
+  "img": "2026-12/2026-12-25-geezhacks-announcement.jpg",
+  "text": "🔐 GeezHacks: Hack the Web\n\nነፃ የ2 ቀን የWeb Security Webinar በYouTube Live!\n\n📢 ምዝገባ ተጀምሯል!\n\n✅ ቀን 1 (አርብ Jan 1)፦ Know Your Target - Web Security Foundations, Recon & Threat Modeling\n✅ ቀን 2 (ቅዳሜ Jan 2)፦ Break the Web - Finding & Exploiting Web Vulnerabilities\n\n👨‍🏫 Instructor፦ Natan Hailu\n📅 አርብ Jan 1 እና ቅዳሜ Jan 2 (ታህሳስ 23 እና 24)\n⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n📺 YouTube Live | 🎁 በነፃ\n\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n📞 ለጥያቄ፦ t.me/geezsecsupport (Telegram)\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P2",
+  "time": "2026-12-25T14:00",
+  "img": "2026-12/2026-12-25-geezhacks-who-its-for.jpg",
+  "text": "👨‍💻 Developer ነዎት? GTSTን ጨርሰዋል? ወይስ Bug Bounty Hunter ነዎት?\n\nይህ ነፃ Webinar ለእርስዎ ነው። የWeb Security ባለሙያ ዌብሳይትን እንዴት እንደሚያጠና እና ድክመቶችን እንዴት እንደሚያገኝ በቀጥታ ያያሉ።\n\n📢 ምዝገባ ተጀምሯል!\n\n🔐 GeezHacks: Hack the Web\n📅 አርብ Jan 1 እና ቅዳሜ Jan 2 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n📺 YouTube Live\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P3",
+  "time": "2026-12-25T18:00",
+  "img": "2026-12/2026-12-25-geezhacks-instructor.jpg",
+  "text": "👨‍🏫 Instructorዎን ይተዋወቁ፦ Natan Hailu\n\nNatan የነፃው Webinar Instructor ናቸው። በWebinarው ላይ Web Security Foundations፣ Recon፣ Threat Modeling እና Web Vulnerabilitiesን በቀጥታ ያሳያሉ።\n\n🔐 GeezHacks: Hack the Web\n📅 አርብ Jan 1 እና ቅዳሜ Jan 2 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n📺 YouTube Live\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P4",
+  "time": "2026-12-26T18:00",
+  "img": "2026-12/2026-12-26-geezhacks-live-recon.jpg",
+  "text": "🔦 አንድ ዌብሳይት ምን ይደብቃል?\n\nLive Recon ማለት አንድን ዌብሳይት ከመሞከር በፊት ስለ እሱ መረጃ መሰብሰብ ነው። የተረሱ ገጾች እና Subdomains እንዴት እንደሚገኙ በቀጥታ እናሳያለን።\n\n⚖️ ሰርቶ ማሳያው ፈቃድ ባለው የመለማመድ ዌብሳይት ላይ ብቻ ነው።\n\n🔐 GeezHacks: Hack the Web\n📅 ቀን 1፦ አርብ Jan 1 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P5",
+  "time": "2026-12-27T18:00",
+  "img": "2026-12/2026-12-27-geezhacks-threat-modeling.jpg",
+  "text": "🏰 የWeb Application ደካማ በሮች የትኞቹ ናቸው?\n\nበWeb Security Threat Modeling አጥቂ Login፣ Input እና Data ላይ እንዴት ሊያነጣጥር እንደሚችል አስቀድመን እናጠናለን። ከዚያም የትኛው ክፍል መጀመሪያ መጠበቅ እንዳለበት እንወስናለን።\n\n🔐 GeezHacks: Hack the Web\n📅 ቀን 1፦ አርብ Jan 1 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P6",
+  "time": "2026-12-28T18:00",
+  "img": "2026-12/2026-12-28-geezhacks-web-vulnerabilities.jpg",
+  "text": "🐞 አንድ ትንሽ BUG ሙሉ ዌብሳይትን አደጋ ላይ ሊጥል ይችላል!\n\nበቀን 2 የተለመዱ Web Application Vulnerabilities እንዴት እንደሚፈጠሩ እና እንዴት እንደሚስተካከሉ በቀጥታ እናሳያለን።\n\n🔐 GeezHacks: Hack the Web\n📅 ቀን 2፦ ቅዳሜ Jan 2 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P21",
+  "time": "2026-12-29T10:00",
+  "img": "2026-12/2026-12-29-geezhacks-spot-the-bug.jpg",
+  "text": "🔍 ስህተቱን ማግኘት ይችላሉ?\n\nበዚህ የLogin ገጽ ላይ አንድ የSecurity ስህተት አለ። ምን እንደሆነ በComment ይጻፉልን! 👇\n\nመልሱን ነገ እንነግርዎታለን።\n\n🔐 GeezHacks: Hack the Web\n📅 አርብ Jan 1 እና ቅዳሜ Jan 2 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n🔗 ለነፃው Webinar ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P22",
+  "time": "2026-12-30T18:00",
+  "img": "2026-12/2026-12-30-geezhacks-what-you-learn.jpg",
+  "text": "📚 በ2 ቀን ውስጥ ምን ይማራሉ?\n\n1️⃣ Web Security Foundations\n2️⃣ Recon\n3️⃣ Threat Modeling\n4️⃣ Finding & Exploiting Web Vulnerabilities\n5️⃣ ድክመቶችን እንዴት ማስተካከል እንደሚቻል\n\n✅ የትናንቱ ጥያቄ መልስ፦ Password በሊንኩ (URL) ውስጥ ይታያል! HTTPS ቢኖርም፣ ሊንኩ በBrowser History እና በServer Logs ውስጥ ስለሚቀመጥ ሌላ ሰው ሊያየው ይችላል። መፍትሄው፦ የLogin ፎርሙን በPOST መላክ እና Passwordን በURL ውስጥ በፍጹም አለማስገባት።\n\n🔐 GeezHacks: Hack the Web\n📅 አርብ Jan 1 እና ቅዳሜ Jan 2 | ⏰ ከምሽቱ 2 ሰዓት (8:00 PM)\n🔗 በነፃ ይመዝገቡ፦ https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P7",
+  "time": "2026-12-31T18:00",
+  "img": "2026-12/2026-12-31-geezhacks-tomorrow.jpg",
+  "text": "⏰ GeezHacks: Hack the Web ነገ ይጀምራል!\n\n📅 ቀን 1፦ አርብ Jan 1 | ከምሽቱ 2 ሰዓት (8:00 PM)\nKnow Your Target - Web Security Foundations, Recon & Threat Modeling\n📺 YouTube Live | 🎁 በነፃ\n\nእስካሁን ካልተመዘገቡ፣ አሁን ይመዝገቡ።\n🔗 https://academy.geezsecurity.com/event\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P8",
+  "time": "2027-01-01T10:00",
+  "img": "2027-01/2027-01-01-geezhacks-day1-live.jpg",
+  "text": "🔴 ዛሬ LIVE ነን!\n\n🔐 GeezHacks: Hack the Web\nቀን 1፦ Know Your Target - Web Security Foundations, Recon & Threat Modeling\n👨‍🏫 Instructor፦ Natan Hailu\n⏰ ዛሬ ከምሽቱ 2 ሰዓት (8:00 PM)\n📺 መግቢያ፦ https://academy.geezsecurity.com/event\n\nጥያቄዎችዎን ይዘው ይምጡ! 🙌\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "P9",
+  "time": "2027-01-02T10:00",
+  "img": "2027-01/2027-01-02-geezhacks-day2-live.jpg",
+  "text": "🔴 ዛሬ ቀን 2 LIVE ነን!\n\n🔐 GeezHacks: Hack the Web\nቀን 2፦ Break the Web - Finding & Exploiting Web Vulnerabilities\n👨‍🏫 Instructor፦ Natan Hailu\n⏰ ዛሬ ከምሽቱ 2 ሰዓት (8:00 PM)\n📺 መግቢያ፦ https://academy.geezsecurity.com/event\n\nቀን 1 ካመለጠዎት፣ ቅጂው በYouTube ቻናላችን ላይ አለ።\n\n#GeezHacks #GeezSecurity #GTWSS #WebSecurity #BugBounty #Ethiopia"
+ },
+ {
+  "key": "jan03-registration-open",
+  "time": "2027-01-03T18:00",
+  "img": "2027-01/2027-01-03-gtwss-registration-open.jpg",
+  "text": "Registration for GTWSS Round 3 is now open. 📢\n\nThe GeezTech Web Security Specialist course takes you from web fundamentals to advanced exploitation, with practice along the way.\n\n✅ 108 hours of training\n✅ 14 hands-on labs\n✅ A 24-hour practical exam\n✅ Lifetime lab access\n\n📅 Registration closes Saturday, January 16.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #BugBounty"
+ },
+ {
+  "key": "jan04-christmas-discount",
+  "time": "2027-01-04T18:00",
+  "img": "2027-01/2027-01-04-gtwss-christmas-discount.jpg",
+  "text": "Our Christmas sale starts today: 35% off GTWSS Round 3. 🎁\n\n4,029 Birr instead of 6,199, until Sunday, January 10.\n\nWhat you get:\n✅ 108 hours of training\n✅ 14 hands-on labs\n✅ A 24-hour practical exam\n\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #ChristmasSale"
+ },
+ {
+  "key": "jan05-what-you-learn",
+  "time": "2027-01-05T18:00",
+  "img": "2027-01/2027-01-05-gtwss-what-you-learn.jpg",
+  "text": "What will you learn in GTWSS? 📚\n\n14 modules, starting with how the web works and ending with professional bug bounty reports:\n\n✅ HTTP, front end and back end\n✅ Web reconnaissance and web proxies\n✅ Broken authentication and sessions\n✅ Injection and database attacks\n✅ Access control and business logic\n✅ API and WAF bypass\n✅ Bug bounty hunting and reporting\n\n🎁 Christmas sale: 35% off, 4,029 Birr instead of 6,199, until Sunday, January 10.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #LearnToHack"
+ },
+ {
+  "key": "jan06-14-labs",
+  "time": "2027-01-06T18:00",
+  "img": "2027-01/2027-01-06-gtwss-14-labs.jpg",
+  "text": "You learn web security by doing it. 👨‍💻\n\nGTWSS comes with 14 labs, so you try each skill yourself. You also get lifetime lab access, so you can come back and practise whenever you like.\n\n🎁 Christmas sale: 35% off, 4,029 Birr instead of 6,199, until Sunday, January 10.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #HandsOnLearning"
+ },
+ {
+  "key": "jan07-genna",
+  "time": "2027-01-07T10:00",
+  "img": "2027-01/2027-01-07-gtwss-genna.jpg",
+  "text": "Melkam Genna! መልካም ገና! 🎁\n\nFrom all of us at Geez Security, we wish you and your family a peaceful and joyful Ethiopian Christmas.\n\nOur 35% Christmas sale on GTWSS runs until Sunday, January 10.\n🔗 academy.geezsecurity.com/course/gtwss\n\n#Genna #EthiopianChristmas #MelkamGenna #GeezSecurity #GTWSS #Ethiopia"
+ },
+ {
+  "key": "jan08-24-hour-exam",
+  "time": "2027-01-08T18:00",
+  "img": "2027-01/2027-01-08-gtwss-24-hour-exam.jpg",
+  "text": "24 hours to show what you can do. ⏰\n\nThe GTWSS exam is hands-on. You work through real tasks and use what you learned in the course.\n\n🎁 Christmas sale: 35% off, 4,029 Birr instead of 6,199, until Sunday, January 10.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #PenetrationTesting"
+ },
+ {
+  "key": "jan09-who-is-it-for",
+  "time": "2027-01-09T18:00",
+  "img": "2027-01/2027-01-09-gtwss-who-is-it-for.jpg",
+  "text": "Who is GTWSS for? 🔍\n\n👨‍💻 Developers who want to keep the websites they build secure\n📚 GTST graduates who are ready to move on to web security\n🐞 Bug Bounty Hunters who want to find more bugs and report them well\n\n🎁 Christmas sale: 35% off, 4,029 Birr instead of 6,199, until Sunday, January 10.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #BugBounty #WebDevelopment"
+ },
+ {
+  "key": "jan10-discount-last-day",
+  "time": "2027-01-10T10:00",
+  "img": "2027-01/2027-01-10-gtwss-discount-last-day.jpg",
+  "text": "Today is the last day of 35% off GTWSS Round 3. ⏳\n\nRegister today for 4,029 Birr. From tomorrow, the price is 6,199 Birr.\n\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #LastDay"
+ },
+ {
+  "key": "jan11-bug-bounty",
+  "time": "2027-01-11T18:00",
+  "img": "2027-01/2027-01-11-gtwss-bug-bounty.jpg",
+  "text": "Finding a bug is only the first step. 🐞\n\nIn GTWSS you learn to:\n\n1️⃣ Find the weakness\n2️⃣ Prove it with evidence\n3️⃣ Report it professionally\n\n📅 Registration closes Saturday, January 16.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #BugBounty #BugBountyHunter"
+ },
+ {
+  "key": "jan12-waf-bypass",
+  "time": "2027-01-12T18:00",
+  "img": "2027-01/2027-01-12-gtwss-waf-bypass.jpg",
+  "text": "What if the website has a firewall? 🏰\n\nA web application firewall (WAF) blocks many attacks, but it can still be bypassed. GTWSS covers WAF bypass techniques and in-depth API security testing, for use in authorised security testing only.\n\n📅 Registration closes Saturday, January 16.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #APISecurity #WAF"
+ },
+ {
+  "key": "jan13-3-days-left",
+  "time": "2027-01-13T18:00",
+  "img": "2027-01/2027-01-13-gtwss-3-days-left.jpg",
+  "text": "3 days left to join GTWSS Round 3. ⏳\n\n✅ 108 hours of training\n✅ 14 hands-on labs\n✅ A 24-hour practical exam\n\n📅 Registration closes Saturday, January 16.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity"
+ },
+ {
+  "key": "jan14-2-days-left",
+  "time": "2027-01-14T18:00",
+  "img": "2027-01/2027-01-14-gtwss-2-days-left.jpg",
+  "text": "2 days left. ⏳\n\nRegistration for GTWSS Round 3 is closing. If you have been thinking about joining, now is the time.\n\n✅ 108 hours of training\n✅ 14 hands-on labs\n✅ A 24-hour practical exam\n\n📅 Registration closes Saturday, January 16.\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity"
+ },
+ {
+  "key": "jan15-1-day-left",
+  "time": "2027-01-15T18:00",
+  "img": "2027-01/2027-01-15-gtwss-1-day-left.jpg",
+  "text": "1 day left to join GTWSS. ⏰\n\nRegistration closes tomorrow, Saturday, January 16. Still have a question? Write to us today: t.me/geezsecsupport on Telegram.\n\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity"
+ },
+ {
+  "key": "jan16-last-day",
+  "time": "2027-01-16T10:00",
+  "img": "2027-01/2027-01-16-gtwss-last-day.jpg",
+  "text": "Last day to register for GTWSS Round 3. 🔴\n\nRegistration closes today.\n\n✅ 108 hours of training\n✅ 14 hands-on labs\n✅ A 24-hour practical exam\n\n🔗 Register: academy.geezsecurity.com/course/gtwss\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity #LastDay"
+ },
+ {
+  "key": "jan17-registration-closed",
+  "time": "2027-01-17T18:00",
+  "img": "2027-01/2027-01-17-gtwss-registration-closed.jpg",
+  "text": "Registration for GTWSS Round 3 is closed. 🔐\n\nThank you to everyone who registered! 🙌\n\nMissed this round? Follow t.me/geeztechgroup on Telegram, and we will tell you when the next one opens.\n\n#WebSecurity #CyberSecurity #Ethiopia #GTWSS #GeezSecurity"
+ }
+]
